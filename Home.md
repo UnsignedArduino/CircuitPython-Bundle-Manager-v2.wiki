@@ -1,9 +1,5 @@
 > **Please note that the wiki is still a work in progress! Contributions are welcomed!**
 
-# CircuitPython-Bundle-Manager-v2
-> A Python program that makes it easy to manage modules on a CircuitPython 
-> device!
-
 The CircuitPython Bundle Manager v2 is a program that allows you to easily 
 download bundles and use them to install modules on CircuitPython devices!
 
