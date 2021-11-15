@@ -12,3 +12,7 @@ As the name implies, it's version 2 of the original
 with many more fixes and features!
 
 ![A picture of the CircuitPython Bundle Manager's Modules tab open](https://raw.githubusercontent.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/main/assets/images/1.png)
+
+## Installation
+
+Follow the wiki [here](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/wiki/Installation).
