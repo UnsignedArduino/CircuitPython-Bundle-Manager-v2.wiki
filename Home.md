@@ -11,4 +11,4 @@ with many more fixes and features!
 
 ## Installation
 
-Follow the wiki [here](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/wiki/Installation).
+Follow the instructions [here](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/wiki/Installation).
