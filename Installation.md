@@ -10,5 +10,8 @@ There will be ZIP files that you can just pass into the Python interpreter event
 
 ### Windows
 
+> TODO
+
 ### Linux / macOS
 
+> TODO
