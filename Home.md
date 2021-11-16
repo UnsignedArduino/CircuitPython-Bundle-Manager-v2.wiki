@@ -12,3 +12,15 @@ with many more fixes and features!
 ## Installation
 
 Follow the instructions [here](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/wiki/Installation).
+
+## Usage
+
+Go to the wiki page [here](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/wiki/Usage).
+
+## Contributing
+
+> TODO: Finish!
+
+## License
+
+This project is distributed under the `GNU General Public License v3.0`. See the [`LICENSE`](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/blob/main/LICENSE) file for the full license. 
