@@ -1,14 +1,12 @@
-# Installation instructions
-
 Here is a guide on how to install the CircuitPython Bundle Manager v2! Ensure that you have at least Python 3.9, it isn't tested against older versions! 
 
-## Install from ZIP
+# Install from ZIP
 
 Eventually, there will be ZIP files that you can just pass into the Python interpreter! (once I get a release in)
 
-## Install from source
+# Install from source
 
-### Windows
+## Windows
 
 1. `cd` to somewhere convenient. (Like a drive where all your projects go)
 2. Download the repo
@@ -21,7 +19,7 @@ Eventually, there will be ZIP files that you can just pass into the Python inter
 
 Steps 4 and 5 are _not required_, but highly recommended. (Skip them if you don't know what a virtual environment is)
 
-### Linux / macOS
+## Linux / macOS
 
 **These instructions have been _only_ tested on Debian + Bash shell.**
 (PRs to fix/add steps for different distros/macOS would be highly appreciated)
@@ -37,12 +35,12 @@ Steps 4 and 5 are _not required_, but highly recommended. (Skip them if you don'
 
 Steps 4 and 5 are _not required_, but highly recommended. (Skip them if you don't know what a virtual environment is)
 
-### Common installation problems
+## Common installation problems
 
-#### `cryptography` is preventing me from installing dependencies!
+### `cryptography` is preventing me from installing dependencies!
 
 Follow the instructions to [install `cryptography`](https://cryptography.io/en/latest/installation/) on your machine. Then try step 6 again. Common installation problems are that you have an outdated `pip`/`pip3` installed.
 
-#### I'm having other problems installing!
+### I'm having other problems installing!
 
 GitHub [Discussions](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/discussions/new) have been enabled for this repo, please open a new discussion if needed! 
