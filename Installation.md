@@ -43,6 +43,6 @@ Steps 4 and 5 are _not required_, but highly recommended. (Skip them if you don'
 
 Follow the instructions to [install `cryptography`](https://cryptography.io/en/latest/installation/) on your machine. Then try step 6 again. Common installation problems are that you have an outdated `pip`/`pip3` installed.
 
-#### Help! I'm having other problems installing!
+#### I'm having other problems installing!
 
 GitHub [Discussions](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/discussions/new) have been enabled for this repo, please open a new discussion if needed! 
