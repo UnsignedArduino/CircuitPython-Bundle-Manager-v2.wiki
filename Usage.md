@@ -1,6 +1,4 @@
-Here is a guide on how to use the CircuitPython Bundle Manager v2!
-
-> TODO: Finish!
+Here is a guide on how to use the CircuitPython Bundle Manager v2! If this is the first time running the CircuitPython Bundle Manager v2, refer to the [first-time preparation](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/wiki/Usage#first-time-preparation) section.
 
 # First-time preparation
 
