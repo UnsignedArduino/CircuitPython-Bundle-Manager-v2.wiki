@@ -1,6 +1,6 @@
 Here is a guide on how to use the CircuitPython Bundle Manager v2! If this is the first time running the CircuitPython Bundle Manager v2, refer to the [first-time preparation](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/wiki/Usage#first-time-preparation) section.
 
-# First-time preparation
+# First-time preparation and usage
 
 Make sure you followed the instructions to [install](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/wiki/Installation) the CircuitPython Bundle Manager v2.
 
@@ -8,9 +8,11 @@ On the first launch, you should see something like this:
 
 ![The CircuitPython Bundle Manager v2 at first launch](https://user-images.githubusercontent.com/38868705/143666071-6d6ac70e-f07b-4f6c-9743-c9e97e43a8cd.png)
 
+## Preparation
+
 The first thing to do is to obtain a GitHub token so you can download bundles to use!
 
-## Obtain a GitHub token
+### Obtain a GitHub token
 
 First, go to the [personal access tokens page](https://github.com/settings/tokens) of your GitHub account and create a new token for the CircuitPython Bundle Manager v2. After you create a token, go to the `Other` tab and click on the `Go to credential settings` button. 
 
@@ -24,7 +26,7 @@ Then, click the `Open credential manager` button. A new dialog will pop up like 
 
 Paste in your new token and press `Save current token`. If successful, you can close the credential manager now!
 
-## Download a new release
+### Download a new release
 
 Go to the `Bundle` tab and click `Add bundle...`. A new dialog will pop up:
 
@@ -36,8 +38,28 @@ Select a release (you will probably choose the latest release at the time of wri
 
 Next, select the bundle in the list box and press the `Use bundle` button. Now you are all set!
 
+## First-time usage
+
+This section covers using the CircuitPython Bundle Manager v2 for the first time.
+
+> TODO: Finish!
+
 # Usage
 
-This section covers various aspects of the CircuitPython Bundle Manager v2 and how to use them. 
+This section covers the various aspects of the CircuitPython Bundle Manager v2 and how to use them. 
+
+## Bundle tab
+
+> TODO: Finish!
+
+## Modules tab
+
+> TODO: Finish!
+
+## Drive tab
+
+> TODO: Finish!
+
+## Other tab
 
 > TODO: Finish!
