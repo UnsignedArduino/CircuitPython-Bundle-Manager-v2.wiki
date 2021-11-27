@@ -52,6 +52,14 @@ Go to the `Drive` tab (`Refresh` if necessary as we only update available drives
 
 Here you can see various stats about the device, including disk space and the contents of `boot_out.txt`. Note that if `None` or a non-CircuitPython drive is selected, you won't be able to manage modules cause they aren't CircuitPython drives! 
 
+### Managing modules on a CircuitPython device
+
+Switch to the `Modules` tab and now you can manage modules! After you select the correct bundle version (if a bundle is selected) under the list of modules you can now manage modules! It should be mostly self-explanatory.
+
+If you want to search for a module, type in the entry above the list of modules in the bundle. 
+
+![The CircuitPython Bundle Manager v2 with the modules tab open demonstrating the search feature](https://user-images.githubusercontent.com/38868705/143667398-e60dd280-fb81-4677-9137-78b18d704620.png)
+
 # Usage
 
 This section covers the various aspects of the CircuitPython Bundle Manager v2 and how to use them. 
