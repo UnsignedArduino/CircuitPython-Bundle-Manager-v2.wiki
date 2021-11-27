@@ -42,7 +42,15 @@ Next, select the bundle in the list box and press the `Use bundle` button. Now y
 
 This section covers using the CircuitPython Bundle Manager v2 for the first time.
 
-> TODO: Finish!
+### Selecting a CircuitPython device
+
+In order to manage modules on an installed device, we must know which device to use!
+
+Go to the `Drive` tab (`Refresh` if necessary as we only update available drives upon launch and when you press the `Refresh` button) and select a CircuitPython drive if you have one plugged in!
+
+![The CircuitPython Bundle Manager v2's drive tab with a CircuitPython device selected](https://user-images.githubusercontent.com/38868705/143667289-3d48a23e-71d6-4b53-a526-d808c676dcd4.png)
+
+Here you can see various stats about the device, including disk space and the contents of `boot_out.txt`. Note that if `None` or a non-CircuitPython drive is selected, you won't be able to manage modules cause they aren't CircuitPython drives! 
 
 # Usage
 
