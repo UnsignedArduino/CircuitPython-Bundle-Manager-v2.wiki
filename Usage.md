@@ -26,7 +26,15 @@ Paste in your new token and press `Save current token`. If successful, you can c
 
 ## Download a new release
 
-> TODO: Finish!
+Go to the `Bundle` tab and click `Add bundle...`. A new dialog will pop up:
+
+![The CircuitPython Bundle Manager v2's add bundle dialog](https://user-images.githubusercontent.com/38868705/143666400-0bd9f47a-b5c3-4824-b76d-22ad892c8938.png)
+
+Select a release (you will probably choose the latest release at the time of writing) and press `Download`! On success, you can close the add bundle dialog (unless you want to add more) and you will now see the just-downloaded bundle in the list!
+
+![The CircuitPython Bundle Manager v2's bundle tab with a single downloaded bundle](https://user-images.githubusercontent.com/38868705/143666441-54cf0139-2508-480f-87cd-c2024bb9b36c.png)
+
+Next, select the bundle in the list box and press the `Use bundle` button. Now you are all set!
 
 # Usage
 
