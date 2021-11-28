@@ -44,3 +44,11 @@ Follow the instructions to [install `cryptography`](https://cryptography.io/en/l
 ### I'm having other problems installing!
 
 GitHub [Discussions](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/discussions/new) have been enabled for this repo, please open a new discussion if needed! 
+
+# Build a binary
+
+First, install the dependencies needed for building from [`build-requirements.txt`](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/blob/main/build-requirements.txt).
+
+On Windows, run [`build.bat`](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/blob/main/build.bat). PRs for a shell-script version on macOS / Linux would be welcomed!
+
+The results are in `dist`. 
