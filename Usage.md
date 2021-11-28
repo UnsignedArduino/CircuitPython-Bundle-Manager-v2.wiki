@@ -62,11 +62,25 @@ If you want to search for a module, type in the entry above the list of modules 
 
 # Usage
 
-This section covers the various aspects of the CircuitPython Bundle Manager v2 and how to use them. 
+This section covers the various buttons (and other things) of the CircuitPython Bundle Manager v2 and how to use them. 
 
 ## Bundle tab
 
-> TODO: Finish!
+![The CircuitPython Bundle Manager v2's bundle tab](https://user-images.githubusercontent.com/38868705/143726254-43b8f65e-2902-40a1-9ed2-309f2bbf62c9.png)
+
+The `Add bundle` button will pop up a dialog showing the releases for the [Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases):
+
+![The CircuitPython Bundle Manager v2's add bundle dialog](https://user-images.githubusercontent.com/38868705/143726362-830bbee5-e03b-41a2-a95f-aa75fc14f369.png)
+
+The `Remove bundle` button will delete the currently selected bundle, allowing you to gain space if needed.
+
+The `Use bundle` button will make the modules tab use the currently selected bundle in the listbox.
+
+The `Bundle info` button will pull up information about the bundle, like where it was downloaded from and how old it is. 
+
+![The CircuitPython Bundle Manager v2's bundle information dialog about the November 27, 2021 auto-release](https://user-images.githubusercontent.com/38868705/143726439-98fac7dc-464d-4701-a9fa-e01325acc415.png)
+
+The `Refresh` button will refresh the currently available releases.
 
 ## Modules tab
 
