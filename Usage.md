@@ -90,7 +90,9 @@ There are two listboxes (well, up to two, depending on whether or not there is a
 
 ## Drive tab
 
-> TODO: Finish!
+![The CircuitPython Bundle Manager v2's drive tab](https://user-images.githubusercontent.com/38868705/143726802-ee80d969-4218-470c-a90c-2c1613a8ce89.png)
+
+The combo box at the top will select the current drive to use when managing modules. The list of selected drives will only update when you press the `Refresh` button so press that if your CircuitPython device isn't showing up!
 
 ## Other tab
 
