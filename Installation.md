@@ -1,8 +1,8 @@
 Here is a guide on how to install the CircuitPython Bundle Manager v2! Ensure that you have at least Python 3.9, it isn't tested against older versions! 
 
-# Install from ZIP
+# Install from binary
 
-Eventually, there will be ZIP files that you can just pass into the Python interpreter! (once I get a release in)
+There will be executables eventually! 
 
 # Install from source
 
