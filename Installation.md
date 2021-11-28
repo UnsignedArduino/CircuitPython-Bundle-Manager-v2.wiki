@@ -7,7 +7,7 @@ I am only able to provide binaries for Windows and Debian - sorry!
 ## Windows
 
 1. Download a [release](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/releases) for Windows.
-2. Verify the sha256 of the downloaded zip file! Optional but highly recommended. 
+2. Verify the SHA256 of the downloaded zip file! Optional but highly recommended. 
 3. Extract to somewhere convenient. (Like a drive where all your projects go)
 4. Run the binary inside the folder!
 5. Create a shortcut to the desktop if you want!
@@ -15,7 +15,7 @@ I am only able to provide binaries for Windows and Debian - sorry!
 ## Debian
 
 1. Download a [release](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/releases) for Debian.
-2. Verify the sha256 of the downloaded .tar.gz file! Optional but highly recommended. 
+2. Verify the SHA256 of the downloaded .tar.gz file! Optional but highly recommended. 
 3. Extract to somewhere convenient. (Like the home directory)
 4. Run the binary inside the folder!
 5. Create a symlink to the desktop if you want!
