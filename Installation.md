@@ -39,7 +39,7 @@ Steps 4 and 5 are _not required_, but highly recommended. (Skip them if you don'
 
 ### `cryptography` is preventing me from installing dependencies!
 
-Follow the instructions to [install `cryptography`](https://cryptography.io/en/latest/installation/) on your machine. Then try step 6 again. Common installation problems are that you have an outdated `pip`/`pip3` installed.
+Follow the instructions to [install `cryptography`](https://cryptography.io/en/latest/installation/) on your machine. Then try step 6 again. Common installation problems are that you have an outdated `pip`/`pip3` installed. `cryptography` will also take a long time to install either way!
 
 ### I'm having other problems installing!
 
@@ -49,6 +49,6 @@ GitHub [Discussions](https://github.com/UnsignedArduino/CircuitPython-Bundle-Man
 
 First, install the dependencies needed for building from [`build-requirements.txt`](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/blob/main/build-requirements.txt).
 
-On Windows, run [`build.bat`](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/blob/main/build.bat). PRs for a shell-script version on macOS / Linux would be welcomed!
+On Windows, run [`build.bat`](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/blob/main/build.bat). On macOS / Linux, run [`build.sh`](https://github.com/UnsignedArduino/CircuitPython-Bundle-Manager-v2/blob/main/build.sh).
 
 The results are in `dist`. 
