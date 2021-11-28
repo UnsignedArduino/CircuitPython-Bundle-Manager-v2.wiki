@@ -84,7 +84,9 @@ The `Refresh` button will refresh the currently available releases.
 
 ## Modules tab
 
-> TODO: Finish!
+![The CircuitPython Bundle Manager v2's modules tab](https://user-images.githubusercontent.com/38868705/143726657-3bc37691-92d6-4d1a-8c9d-a3c426b32547.png)
+
+There are two listboxes (well, up to two, depending on whether or not there is a bundle selected and a CircuitPython drive is selected) - the one on the left will show the available modules in the currently selected bundle version (you can change the version under the bundle listbox using the combo box) while the right listbox holds the modules currently installed in the selected CircuitPython device if one is selected. The install, reinstall, and uninstall buttons will enable themselves depending on which module is selected and where. 
 
 ## Drive tab
 
