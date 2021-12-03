@@ -96,18 +96,18 @@ The combo box at the top will select the current drive to use when managing modu
 
 ## Other tab
 
-![The CircuitPython Bundle Manager v2's other tab](https://user-images.githubusercontent.com/38868705/143726972-b26d26ac-34b4-4919-86f4-75982d493d0f.png)
+![The CircuitPython Bundle Manager v2's other tab](https://user-images.githubusercontent.com/38868705/144679006-dc8363f6-8c1a-4abc-a9f6-9a876f679324.png)
 
 The other tab contains settings for the CircuitPython Bundle Manager v2 and contains links to important places like this documentation. 
 
 If you press the <kbd>Shift</kbd> key then some of the buttons will change:
 
-![The CircuitPython Bundle Manager v2's other tab while the shift key is pressed](https://user-images.githubusercontent.com/38868705/143727174-48cf255c-b6b9-42a7-9cf5-8ca6d516c635.png)
+![The CircuitPython Bundle Manager v2's other tab while the shift key is pressed](https://user-images.githubusercontent.com/38868705/144679043-b4ebc26a-655b-4367-bc99-39e6b5b4807b.png)
 
 ### Credential settings
 
 ![The CircuitPython Bundle Manager v2's credential settings page](https://user-images.githubusercontent.com/38868705/143727526-0bc8a661-1734-4608-81ee-393958fa9a68.png)
 
-This page allows you manage your GitHub token used to find available bundles. 
+This page allows you to manage your GitHub token used to find available bundles. 
 
 Note that if you uncheck the checkbutton that saves your GitHub token in the OS' credential manager while there is a token stored it will **not delete it from the OS' credential manager!** You should manually delete the key, uncheck the setting, then paste your key back in to use it for the duration of the application's lifetime so that it only stays in memoiry. 
