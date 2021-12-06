@@ -30,7 +30,11 @@ Paste in your new token and press `Save current token`. If successful, you can c
 
 Go to the `Bundle` tab and click `Add bundle...`. A new dialog will pop up:
 
-![The CircuitPython Bundle Manager v2's add bundle dialog](https://user-images.githubusercontent.com/38868705/143666400-0bd9f47a-b5c3-4824-b76d-22ad892c8938.png)
+![The CircuitPython Bundle Manager v2's bundle repository dialog](https://user-images.githubusercontent.com/38868705/144777588-82d932fe-e2f1-4eef-a5b4-4418f1c69de7.png)
+
+This allows you to download releases from either the [main repository](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) or the [community repository](https://github.com/adafruit/CircuitPython_Community_Bundle). Choose `Adafruit CircuitPython Bundle`. (if you need a community bundle you can always click `CircuitPython Community Bundle` instead)
+
+![The CircuitPython Bundle Manager v2's add bundle dialog](https://user-images.githubusercontent.com/38868705/144779396-1819c82f-8d13-487a-b86a-b0070030b844.png)
 
 Select a release (you will probably choose the latest release at the time of writing) and press `Download`! On success, you can close the add bundle dialog (unless you want to add more) and you will now see the just-downloaded bundle in the list!
 
@@ -68,9 +72,13 @@ This section covers the various buttons (and other things) of the CircuitPython 
 
 ![The CircuitPython Bundle Manager v2's bundle tab](https://user-images.githubusercontent.com/38868705/143726254-43b8f65e-2902-40a1-9ed2-309f2bbf62c9.png)
 
-The `Add bundle` button will pop up a dialog showing the releases for the [Adafruit_CircuitPython_Bundle](https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases):
+The `Add bundle` button will pop up a dialog that allows you to choose whether to download releases from either the [main repository](https://github.com/adafruit/Adafruit_CircuitPython_Bundle) or the [community repository](https://github.com/adafruit/CircuitPython_Community_Bundle). Choose `Adafruit CircuitPython Bundle`. 
 
-![The CircuitPython Bundle Manager v2's add bundle dialog](https://user-images.githubusercontent.com/38868705/143726362-830bbee5-e03b-41a2-a95f-aa75fc14f369.png)
+![The CircuitPython Bundle Manager v2's bundle repository dialog](https://user-images.githubusercontent.com/38868705/144777588-82d932fe-e2f1-4eef-a5b4-4418f1c69de7.png)
+
+Then, you can download a release using the release selector:
+
+![The CircuitPython Bundle Manager v2's add bundle dialog](https://user-images.githubusercontent.com/38868705/144779396-1819c82f-8d13-487a-b86a-b0070030b844.png)
 
 The `Remove bundle` button will delete the currently selected bundle, allowing you to gain space if needed.
 
